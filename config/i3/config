@@ -212,7 +212,7 @@ bindsym Mod1+r mode "resize"
 #######################################################################
 exec i3-config-wizard
 
-exec_always feh --bg-fill /home/hector/Imágenes/wallpaper2.png
+exec_always feh --bg-fill /home/$USER/Imágenes/wallpaper2.png
 exec_always setxkbmap es
 exec_always picom --config /home/$USER/.config/picom/picom.conf
 exec_always /home/$USER/.config/polybar/launch.sh
